@@ -1,0 +1,41 @@
+# Build directories
+build*/
+out/
+bin/
+
+# Compiled object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Executables (if any are built in the root)
+npifuzz
+npifuzz-db-approx
+npifuzz-db-compress
+npifuzz-db-create
+
+# CMake artifacts (if someone runs cmake in the root)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+config.h
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python artifacts (if any)
+__pycache__/
+*.py[cod]
+
+# OS-specific files
+.DS_Store
+Thumbs.db
